@@ -1,0 +1,13 @@
+html {
+    scroll-behavior: smooth; /* Scroll fluide pour tous les liens internes */
+  }
+
+  /* Animation légère à l'arrivée sur la section */
+  .highlight {
+    animation: highlightFade 0.8s ease-in-out;
+  }
+
+  @keyframes highlightFade {
+    0% { background-color: rgba(255, 235, 59, 0.5); }
+    100% { background-color: transparent; }
+  }
